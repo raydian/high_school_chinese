@@ -1,0 +1,247 @@
+{
+  "main": {
+    "id": "68b80d204e2a34aa",
+    "type": "split",
+    "children": [
+      {
+        "id": "78710998dbe11e53",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6183163db3eb0ae8",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "output/按单元拆分-格式化/第一单元/第一单元-第1课-沁园春·长沙.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "第一单元-第1课-沁园春·长沙"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ec51888375c2eb65",
+    "type": "split",
+    "children": [
+      {
+        "id": "90b7f7401eb1cb78",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d3f35f5f822096a9",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "037e216506dde7c9",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "81bdfe63b627278a",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          },
+          {
+            "id": "05c5d96532fa9d17",
+            "type": "leaf",
+            "state": {
+              "type": "recent-files",
+              "state": {},
+              "icon": "clock",
+              "title": "Recent files"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "33e5067c1abb362b",
+    "type": "split",
+    "children": [
+      {
+        "id": "fbcb26115b8be6d7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a9faefc7ff9521b2",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "反向链接"
+            }
+          },
+          {
+            "id": "1a73eb6a0e846541",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "出链"
+            }
+          },
+          {
+            "id": "b8e25f2dd181da49",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "d56d96f6d0159e6e",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "5408f4d12fd4b538",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "大纲"
+            }
+          },
+          {
+            "id": "cb56877c319dc185",
+            "type": "leaf",
+            "state": {
+              "type": "claudian-view",
+              "state": {},
+              "icon": "bot",
+              "title": "Claudian"
+            }
+          }
+        ],
+        "currentTab": 5
+      }
+    ],
+    "direction": "horizontal",
+    "width": 419.5,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false,
+      "obsidian-git:Open Git source control": false,
+      "realclaudian:Open Claudian": false,
+      "obsidian-excalidraw-plugin:新建绘图文件": false,
+      "templater-obsidian:Templater": false
+    }
+  },
+  "active": "6183163db3eb0ae8",
+  "lastOpenFiles": [
+    "output/按单元拆分-格式化/第一单元/第一单元-第3课-哦，香雪.md",
+    "output/按单元拆分-格式化/第一单元/第一单元-第2课-致云雀.md",
+    "output/按单元拆分-格式化/第一单元/第一单元-第2课-立在地球边上放号.md",
+    "output/按单元拆分-格式化/第一单元/第一单元-第2课-红烛.md",
+    "output/按单元拆分-格式化/第一单元/第一单元-第2课-峨日朵雪峰之侧.md",
+    "output/按单元拆分-格式化/第一单元/第一单元-第1课-沁园春·长沙.md",
+    "output/按单元拆分-格式化/第一单元/第一单元-单元学习任务.md",
+    "output/按单元拆分-格式化/第一单元/第一单元-单元导读.md",
+    "output/按单元拆分/第一单元/第一单元-第1课-沁园春·长沙.md",
+    "output/按单元拆分-格式化/第四单元/第四单元-学习活动二-家乡文化生活现状调查.md",
+    "output/按单元拆分-格式化/第四单元/第四单元-学习活动三-参与家乡文化建设.md",
+    "output/按单元拆分-格式化/第四单元/第四单元-学习活动一-记录家乡的人和物.md",
+    "output/按单元拆分-格式化/第四单元/第四单元-单元导读.md",
+    "output/按单元拆分-格式化/第四单元",
+    "output/按单元拆分-格式化/第六单元/第六单元-第13课-读书：目的和前提.md",
+    "output/按单元拆分-格式化/第六单元/第六单元-第13课-上图书馆.md",
+    "output/按单元拆分-格式化/第六单元/第六单元-第12课-拿来主义.md",
+    "output/按单元拆分-格式化/第六单元/第六单元-第11课-反对党八股（节选）.md",
+    "output/按单元拆分-格式化/第六单元/第六单元-第10课-师说.md",
+    "output/按单元拆分-格式化/第六单元/第六单元-单元导读.md",
+    "output/按单元拆分-格式化/第六单元/第六单元-第10课-劝学.md",
+    "output/按单元拆分-格式化/第六单元/第六单元-单元学习任务.md",
+    "output/按单元拆分-格式化/第六单元",
+    "output/按单元拆分-格式化/第八单元/第八单元-学习活动二-把握古今词义的联系与区别.md",
+    "output/按单元拆分-格式化/第八单元/第八单元-学习活动三-词义的辨析和词语的使用.md",
+    "output/按单元拆分-格式化/第八单元/第八单元-学习活动一-丰富词语积累.md",
+    "output/按单元拆分-格式化/第八单元/第八单元-古诗词诵读-鹊桥仙（纤云弄巧）.md",
+    "output/按单元拆分-格式化/第八单元/第八单元-古诗词诵读-静女.md",
+    "output/按单元拆分-格式化/第八单元",
+    "output/按单元拆分-格式化/第五单元",
+    "output/按单元拆分-格式化/第二单元",
+    "output/按单元拆分-格式化/第三单元",
+    "output/按单元拆分-格式化/第七单元",
+    "output/按单元拆分-格式化/第一单元",
+    "output/按单元拆分-格式化",
+    "scripts/format_split_markdown.py"
+  ]
+}
